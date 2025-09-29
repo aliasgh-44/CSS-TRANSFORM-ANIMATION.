@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>10 Hover Transform Animations</title>
+  <style>
+    body {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f9f9f9;
+
+    }
+
+    .shape {
+      width: 80px;
+      height: 80px;
+      background: #2ecc71;
+      color: white;
+      font-weight: bold;
+      font-family: sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      transition: all 0.5s ease;
+      cursor: pointer;
+    }
+
+    /* 1. Rotate */
+    .shape1:hover {
+      transform: rotate(360deg);
+      background-color: purple;
+     
+    }
+
+    /* 2. Scale */
+    .shape2:hover {
+      transform: scale(1.5);
+      background-color: yellowgreen;
+    }
+
+    /* 3. Skew */
+    .shape3:hover {
+      transform: skew(20deg, 10deg);
+      background-color: orangered;
+    }
+
+    /* 4. Translate X */
+    .shape4:hover {
+      transform: translateX(50px);
+      background-color: orange;
+    }
+
+    /* 5. Translate Y */
+    .shape5:hover {
+      transform: translateY(50px);
+      background-color: beige;
+    }
+
+    /* 6. Rotate + Scale */
+    .shape6:hover {
+      transform: rotate(180deg) scale(1.3);
+      background-color: antiquewhite;
+    }
+
+    /* 7. Flip */
+    .shape7:hover {
+      transform: rotateY(180deg);
+      background-color: gray;
+    }
+
+    /* 8. Bounce (simulated on hover with scale) */
+    .shape8:hover {
+      transform: translateY(-30px);
+      background-color: yellow;
+    }
+
+    /* 9. Diagonal Move */
+    .shape9:hover {
+      transform: translate(40px, 40px);
+      background-color: aqua;
+    }
+
+    /* 10. Pulse (scale + opacity on hover) */
+    .shape10:hover {
+      transform: scale(1.2);
+      opacity: 0.7;
+      background-color:  blue;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="shape shape1">1</div>
+  <div class="shape shape2">2</div>
+  <div class="shape shape3">3</div>
+  <div class="shape shape4">4</div>
+  <div class="shape shape5">5</div>
+  <div class="shape shape6">6</div>
+  <div class="shape shape7">7</div>
+  <div class="shape shape8">8</div>
+  <div class="shape shape9">9</div>
+  <div class="shape shape10">10</div>
+
+</body>
+</html>
